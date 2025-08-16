@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A4U - Clothing made easy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .feature-icon { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="https://A4U.com" class="text-2xl font-bold gradient-bg bg-clip-text text-transparent">A4U</a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="https://A4U.com" class="text-gray-700 hover:text-purple-600 transition-colors">Home</a>
+                    <a href="https://A4U.com/features" class="text-gray-700 hover:text-purple-600 transition-colors">Features</a>
+                    <a href="https://A4U.com/how-it-works" class="text-gray-700 hover:text-purple-600 transition-colors">How It Works</a>
+                    <a href="https://A4U.com/contact" class="text-gray-700 hover:text-purple-600 transition-colors">Contact</a>
+                </div>
+                <a href="https://A4U.com/get-started" class="gradient-bg text-white px-6 py-2 rounded-full hover:opacity-90 transition-opacity">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl font-bold mb-6 leading-tight">
+                        Your Perfect Style, <br>
+                        <span class="text-yellow-300">Powered by AI</span>
+                    </h1>
+                    <p class="text-xl mb-8 text-gray-100">
+                        Get personalized clothing recommendations based on your skin tone, body shape, and height. Try on outfits virtually before you buy.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://A4U.com/virtual-fitting" class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">
+                            Try Virtual Fitting
+                        </a>
+                        <a href="https://A4U.com/demo" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-purple-600 transition-colors">
+                            Watch Demo
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
+                        <div class="text-center mb-6">
+                            <div class="w-24 h-24 bg-white/20 rounded-full mx-auto mb-4 flex items-center justify-center">
+                                <span class="text-4xl">👤</span>
+                            </div>
+                            <h3 class="text-xl font-semibold">AI Style Analysis</h3>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between bg-white/10 rounded-lg p-3">
+                                <span>Skin Tone Match</span>
+                                <span class="text-green-300">✓ Perfect</span>
+                            </div>
+                            <div class="flex items-center justify-between bg-white/10 rounded-lg p-3">
+                                <span>Body Shape Fit</span>
+                                <span class="text-green-300">✓ Excellent</span>
+                            </div>
+                            <div class="flex items-center justify-between bg-white/10 rounded-lg p-3">
+                                <span>Style Preference</span>
+                                <span class="text-green-300">✓ Matched</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose A4U?</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Experience the future of fashion with our AI-powered platform that makes finding your perfect style effortless.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-hover bg-gray-50 rounded-2xl p-8 text-center">
+                    <div class="feature-icon w-16 h-16 rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="text-2xl text-white">🎯</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">Personalized Recommendations</h3>
+                    <p class="text-gray-600">
+                        Get clothing suggestions tailored to your unique skin tone, body shape, and height for the perfect fit every time.
+                    </p>
+                </div>
+                
+                <div class="card-hover bg-gray-50 rounded-2xl p-8 text-center">
+                    <div class="feature-icon w-16 h-16 rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="text-2xl text-white">👗</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">Virtual Try-On</h3>
+                    <p class="text-gray-600">
+                        Upload your photo and drag & drop clothes from any source to see how outfits look on you instantly.
+                    </p>
+                </div>
+                
+                <div class="card-hover bg-gray-50 rounded-2xl p-8 text-center">
+                    <div class="feature-icon w-16 h-16 rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="text-2xl text-white">🏪</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">Local Store Integration</h3>
+                    <p class="text-gray-600">
+                        Connect with local clothing stores for seamless shopping experiences and support your community retailers.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <a href="https://A4U.com" class="text-2xl font-bold gradient-bg bg-clip-text text-transparent mb-4">A4U</a>
+                    <p class="text-gray-400">
+                        Revolutionizing fashion with AI-powered personalization and virtual try-on technology.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Product</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="https://A4U.com/virtual-try-on" class="hover:text-white transition-colors">Virtual Try-On</a></li>
+                        <li><a href="https://A4U.com/style-analysis" class="hover:text-white transition-colors">Style Analysis</a></li>
+                        <li><a href="https://A4U.com/store-locator" class="hover:text-white transition-colors">Store Locator</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="https://A4U.com/about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="https://A4U.com/careers" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="https://A4U.com/press" class="hover:text-white transition-colors">Press</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="https://A4U.com/help" class="hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="https://A4U.com/privacy" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="https://A4U.com/terms" class="hover:text-white transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 <a href="https://A4U.com" class="hover:text-white transition-colors">A4U.com</a>. All rights reserved. Powered by AI fashion technology.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
